@@ -1,0 +1,150 @@
+{
+  ".gitattributes": {
+    "bytes": 14,
+    "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
+  },
+  ".gitignore": {
+    "bytes": 1030,
+    "sha256": "929b2111de11c7d0588678cf7e55abba37dfdbdb32b64cdbcb4cf694688cd9a6"
+  },
+  "README.md": {
+    "bytes": 926,
+    "sha256": "305f6b017388d8dd3eed41efa4bfaf5ee4da9d2d9c31e37355794d532ea310c7"
+  },
+  "RESTAURACAO.md": {
+    "bytes": 1055,
+    "sha256": "751262b57117463a0c25923e021eba0ccd6216c50281344cae1409d598d23e81"
+  },
+  "config/camera.json": {
+    "bytes": 56,
+    "sha256": "77cc7ff3cb82aa412e7688a093df23ff44c713f0e3b2ef1f1a860c99e8b9daf4"
+  },
+  "config/qualidade.json": {
+    "bytes": 44,
+    "sha256": "7cb4933d81f8a59c933c0b90df3cca1ed3d8eb815c553fab9931554a21cd652a"
+  },
+  "docs/D02/Entrada/LEIA-ME.md": {
+    "bytes": 163,
+    "sha256": "b15a52fc4d15504e64380c1bc189cd89e5c6242a7d98aefc88c2c6b198b73e96"
+  },
+  "docs/D02/FONTES.md": {
+    "bytes": 2174,
+    "sha256": "8b70ca2c9c2f1502908436863bd5b29a38e4893e1d9e60b6ec73dc47dde70836"
+  },
+  "docs/D02/Fichas/01.md": {
+    "bytes": 1222,
+    "sha256": "5683ed8dfed04929de61f260e5beac3e65ab8e8f3a61734866a59c01cd9c1125"
+  },
+  "docs/D02/Fichas/02.md": {
+    "bytes": 1268,
+    "sha256": "3812ab0ca90d557c34a23d86e2084be554c67f6fb5f470cdc48116c98c19b21a"
+  },
+  "docs/D02/Fichas/03.md": {
+    "bytes": 1995,
+    "sha256": "a20db9625be47dcf76702b8d43d9921b1ca91ab6c9e9d05574b7c1cea2255f6b"
+  },
+  "docs/D02/Fichas/04.md": {
+    "bytes": 1255,
+    "sha256": "1b47f59a98e353525783341ccc7f2865a0cb64e2df779b2a535f457ab7ce97c6"
+  },
+  "docs/D02/Fichas/05.md": {
+    "bytes": 1050,
+    "sha256": "0809187813986ce03941a239a575a61c16627b1390d43e77ce574a7a9ec07c63"
+  },
+  "docs/D02/Fichas/06.md": {
+    "bytes": 1884,
+    "sha256": "920357409b4fd8932c394facce5f23fc77f52da025dece705453dc36db4873f6"
+  },
+  "docs/D02/Fichas/07.md": {
+    "bytes": 1420,
+    "sha256": "c08096906bfa8523ff141a925e0d7c4707997c4508d3142ff5dd288df8e30fd9"
+  },
+  "docs/D02/Fichas/08.md": {
+    "bytes": 1644,
+    "sha256": "d7ee93cf6406b3dce38e7f0c101726f7e3fd474f0902c91d5cacc5ee30d88071"
+  },
+  "docs/D02/Fichas/09.md": {
+    "bytes": 1534,
+    "sha256": "80d6741b37ba9eacdd0c2cc7eb65af25b8c6797db014b194000b7d3b40801189"
+  },
+  "docs/D02/Fichas/10.md": {
+    "bytes": 1335,
+    "sha256": "5ccf1017a4371e5d55dca0c7a03e14c074aca03c159d874b67d2fe620035200e"
+  },
+  "docs/D02/Fichas/11.md": {
+    "bytes": 1248,
+    "sha256": "777e44378e6545d578515a4d7000bb44e0f124848af090a2f300f613f03b4af2"
+  },
+  "docs/D02/Fichas/12.md": {
+    "bytes": 1053,
+    "sha256": "ea3d708cc3c8a49fb320152ac5f2ac1a44fb99a9ac2d548b961e33e6c461875d"
+  },
+  "docs/D02/Fichas/13.md": {
+    "bytes": 1374,
+    "sha256": "b1a5cbd48c5a44df720c42d7c347b6f9965d6607707fcfdfa51b5c1f34b0affb"
+  },
+  "docs/D02/Fichas/14.md": {
+    "bytes": 1363,
+    "sha256": "97ed90051c1cffdee59cc319555434e7b97c213b6da0a72d5fc80b253dea078e"
+  },
+  "docs/D02/Fichas/15.md": {
+    "bytes": 1143,
+    "sha256": "d1b033b61af26d5e73c92cf7f54311123aa793435979db285a4f293de91c46e7"
+  },
+  "docs/D02/Fichas/16.md": {
+    "bytes": 1748,
+    "sha256": "2dbb2a355b9927b83cd16cb74116abe7e5ede4fe691dd5e5b068bc8e4b046438"
+  },
+  "docs/D02/INDICE_D02.md": {
+    "bytes": 5936,
+    "sha256": "9fcab40313a9ca69a1eccf94de8c2b89e1a0d79e683e9f3bfd333832b1be524d"
+  },
+  "docs/D02/MODELO.md": {
+    "bytes": 864,
+    "sha256": "3c3c4c34cb29262adde7336dbbde7098aa4446aa913690385dcaae4ac341f401"
+  },
+  "docs/D02_CONFLITOS.md": {
+    "bytes": 1153,
+    "sha256": "ac0aa29c0beb8e4149f03083a7458720b333a8ff88e3e053f5238bb67d9178f6"
+  },
+  "docs/D02_CONHECIMENTO_ADICIONADO.md": {
+    "bytes": 1976,
+    "sha256": "fb092ee053beb13e3b8b7492bb990dbddecc07fff0abbdb22bbe3f665fbf6473"
+  },
+  "docs/D02_CONSOLIDACAO.md": {
+    "bytes": 14669,
+    "sha256": "144723acce9d37e6a833819d734053358a61073bc65143df7714f321824fea6b"
+  },
+  "docs/D02_LACUNAS_RESTANTES.md": {
+    "bytes": 1745,
+    "sha256": "c667daa7abe77d7cf30ba4cfab50830d21df1a1913ceca5a33ff4e9f5cd0d7c6"
+  },
+  "docs/G01/DIAGNOSTICO_VERSIONAMENTO_G01.md": {
+    "bytes": 3412,
+    "sha256": "cad456a95993bc644acd4c41b9c97681e82199b27b1677a98927d7843ed04c1e"
+  },
+  "docs/Governanca_D01.md": {
+    "bytes": 1712,
+    "sha256": "4efbb34603c6117ea9d8c64fc17fdf5a52b2aa255cc69c24f6b872b15b29291f"
+  },
+  "lib/geral.py": {
+    "bytes": 1209,
+    "sha256": "d6324a7728edf3f8eab3cb125c739abd0cdd3c47e0fa25665a1d4fb30ebb95bb"
+  },
+  "lib/perfil_foxy.py": {
+    "bytes": 60,
+    "sha256": "82cf233b6a4843d2041ba6fd12920fe9cbd74a21b472993437550508281217c2"
+  },
+  "lib/teste.py": {
+    "bytes": 332,
+    "sha256": "42ad10564c87dec685f6cc24b6821a3eca12be2db312c67d52d76124579f5316"
+  },
+  "manual/Manual_Mestre_D02_v0.1.0.md": {
+    "bytes": 22016,
+    "sha256": "9844dae59cf5f0bacf275392120c1c0aa47995e683c8a767e390078e87ef0ccd"
+  },
+  "verificar.py": {
+    "bytes": 749,
+    "sha256": "fbe91693bbb5e24709d8dfd48d034957921574a7d9e9b77cc680ec5bbc833a3b"
+  }
+}
